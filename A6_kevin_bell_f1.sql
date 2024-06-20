@@ -10,3 +10,5 @@ BEGIN
 END
 GO
 SELECT dbo.EmployeeCountByRegion('Eastern')
+
+--0
