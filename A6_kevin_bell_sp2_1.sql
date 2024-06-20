@@ -13,3 +13,10 @@ BEGIN
 END
 GO
 EXEC ExpediteDelivery 'ALFKI'
+
+-- (0 rows affected)
+
+-- (6 rows affected)
+
+-- Completion time: 2024-06-20T13:50:27.7513744-06:00
+
