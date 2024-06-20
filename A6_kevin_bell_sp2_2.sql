@@ -24,3 +24,12 @@ BEGIN
 END
 GO
 EXEC ExpediteSpecificOrder 10248
+
+-- NewExpediteDate
+-- 1996-07-25 00:00:00.000
+
+--(1 row affected)
+
+--(1 row affected)
+
+--Completion time: 2024-06-20T13:53:51.5618251-06:00
