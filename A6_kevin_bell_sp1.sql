@@ -1,11 +1,11 @@
 CREATE PROCEDURE UpdateDiscount @categoryName nvarchar(15)
 AS
 BEGIN
-    UPDATE [Order Details]
+    UPDATE od
     SET Discount = CASE 
-        WHEN UnitPrice * Quantity < 50 THEN Discount + 0.05
-        WHEN UnitPrice * Quantity >= 50 AND UnitPrice * Quantity < 100 THEN Discount + 0.10
-        WHEN UnitPrice * Quantity > 100 THEN Discount + 0.15
+        WHEN od.UnitPrice * Quantity < 50 THEN Discount + 0.05
+        WHEN od.UnitPrice * Quantity >= 50 AND od.UnitPrice * Quantity < 100 THEN Discount + 0.10
+        WHEN od.UnitPrice * Quantity > 100 THEN Discount + 0.15
         ELSE Discount
     END
     FROM [Order Details] od
@@ -15,3 +15,7 @@ BEGIN
 END
 GO
 EXEC UpdateDiscount 'Beverages'
+
+--(404 rows affected)
+
+--Completion time: 2024-06-20T11:24:37.9754653-06:00
